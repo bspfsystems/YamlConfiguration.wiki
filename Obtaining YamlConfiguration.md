@@ -66,5 +66,5 @@ The `.jar` file will be located in the `target/` folder.
 
 ## Download
 
-You can download the latest version of YamlConfiguration from [here](https://github.com/bspfsystems/YamlConfiguration/releases/lastest/).<br />
+You can download the latest version of YamlConfiguration from [here](https://github.com/bspfsystems/YamlConfiguration/releases/latest/).<br />
 The latest version is 1.1.0.
